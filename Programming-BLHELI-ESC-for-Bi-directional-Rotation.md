@@ -63,3 +63,4 @@ void loop() {
   
 ## Conclusion
 The motor is able to run in a bidirectional manner using PWM signals for control. However, the motor is unable to run at very low speeds. The nut used to secure the reaction wheel unwinds in the counterclockwise rotation due to the thread of the shaft on the motor hence the need for a different motor shaft and alternative method to secure the reaction wheel. 
+[Youtube Video](https://youtu.be/8S9VbqsESTc)
